@@ -1,0 +1,27 @@
+
+<svg width="17px" height="17px" viewBox="0 0 17 17" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <defs>
+        <polygon id="path-8costm00mi-1" points="0 0 17 0 17 17 0 17"></polygon>
+        <polygon id="path-8costm00mi-3" points="0 0 8.5 0 8.5 8.5 0 8.5"></polygon>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Actions-list-link" transform="translate(-672.000000, -1460.000000)">
+            <g id="Group-7" transform="translate(672.000000, 1460.000000)">
+                <g id="Group-3">
+                    <mask id="mask-8costm00mi-2" fill="white">
+                        <use xlink:href="#path-8costm00mi-1"></use>
+                    </mask>
+                    <g id="Clip-2"></g>
+                    <path d="M1.75382248,16.0221809 C1.32595028,16.0221809 0.977845985,15.6740767 0.977845985,15.2461854 L0.977845985,1.75382994 C0.977845985,1.32595778 1.32595028,0.977834392 1.75382248,0.977834392 L8.80738878,0.977834392 L8.80738878,-1.14829045e-05 L1.75382248,-1.14829045e-05 C0.786751293,-1.14829045e-05 0,0.786777998 0,1.75382994 L0,15.2461854 C0,16.2132373 0.786751293,17.0000077 1.75382248,17.0000077 L15.2461794,17.0000077 C16.2132506,17.0000077 17,16.2132373 17,15.2461854 L17,8.19261987 L16.0221751,8.19261987 L16.0221751,15.2461854 C16.0221751,15.6740767 15.6740516,16.0221809 15.2461794,16.0221809 L1.75382248,16.0221809 Z" id="Fill-1" fill="#fff" mask="url(#mask-8costm00mi-2)"></path>
+                </g>
+                <g id="Group-6" transform="translate(8.500000, 0.000000)">
+                    <mask id="mask-8costm00mi-4" fill="white">
+                        <use xlink:href="#path-8costm00mi-3"></use>
+                    </mask>
+                    <g id="Clip-5"></g>
+                    <polygon id="Fill-4" fill="#fff" mask="url(#mask-8costm00mi-4)" points="3.6634369 -3.72084227e-06 3.6634369 0.950559855 6.87784166 0.950559855 0 7.82838797 0.671613354 8.5 7.54945502 1.62215328 7.54945502 4.83657032 8.50000186 4.83657032 8.50000186 -3.72084227e-06 8.02473774 -3.72084227e-06"></polygon>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>
